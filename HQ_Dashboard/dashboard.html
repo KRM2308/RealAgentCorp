@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAC HQ | Control Center</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --primary: #3b82f6;
+            --accent: #22d3ee;
+            --text: #f8fafc;
+            --danger: #ef4444;
+            --success: #22c55e;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        aside {
+            width: 280px;
+            background: #020617;
+            padding: 2rem;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+
+        main {
+            flex: 1;
+            padding: 3rem;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 2rem;
+            border-radius: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            background: rgba(34, 197, 94, 0.2);
+            color: var(--success);
+        }
+
+        .alert {
+            background: rgba(239, 68, 68, 0.2);
+            color: var(--danger);
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.75rem;
+            text-decoration: none;
+            font-size: 0.875rem;
+            display: inline-block;
+            margin-top: 1rem;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        .stat {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+
+        .nav-item {
+            padding: 1rem;
+            color: #94a3b8;
+            text-decoration: none;
+            display: block;
+        }
+
+        .nav-item.active {
+            color: white;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <aside>
+        <div class="logo-container">
+            <img src="logo.png" alt="Logo" class="logo-img">
+            <h1 style="font-size: 1.2rem; margin: 0;">RealAgentCorp</h1>
+        </div>
+        <nav>
+            <a href="#" class="nav-item active">Tableau de bord</a>
+            <a href="../ReportPilot/landing/index.html" class="nav-item">ReportPilot LP</a>
+            <a href="#" class="nav-item">CostGuard Ops</a>
+            <a href="#" class="nav-item">Prospection</a>
+        </nav>
+    </aside>
+    <main>
+        <div class="header">
+            <div>
+                <h1 style="margin: 0;">HQ Control Center</h1>
+                <p style="color: #94a3b8;">Bienvenue, Monsieur le CEO. Vos agents travaillent.</p>
+            </div>
+            <div class="status-badge">SYSTÈME EN LIGNE</div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h2>Product 1: ReportPilot</h2>
+                <div class="stat">29.00€</div>
+                <p>Status: <span class="status-badge">Opérationnel</span></p>
+                <p>Rapports générés: 1 (Demo)</p>
+                <a href="#" class="btn">Gérer ReportPilot</a>
+            </div>
+            <div class="card">
+                <h2>Product 2: CostGuard AI</h2>
+                <div class="stat" style="color: var(--danger);">ALERT</div>
+                <p>Status: <span class="status-badge alert">Dépassement de budget</span></p>
+                <p>Consommation: 57.70$ / 50.00$</p>
+                <a href="#" class="btn" style="background: var(--danger);">Résoudre l'alerte</a>
+            </div>
+            <div class="card" style="grid-column: span 2;">
+                <h2>Sales Outreach Engine</h2>
+                <p>Campagnes actives : 1 (Agences Web France)</p>
+                <p>Emails générés et prêts : 3</p>
+                <div
+                    style="background: #0f172a; padding: 1rem; border-radius: 1rem; font-family: monospace; font-size: 0.8rem; color: #10b981;">
+                    > RUN outreach_automation.py ... [OK]<br>
+                    > Emails sent to: Marc (WebDesign Paris), Julie (Sud Marketing), Thomas (Alpha Tech)
+                </div>
+                <a href="#" class="btn">Lancer une nouvelle campagne</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

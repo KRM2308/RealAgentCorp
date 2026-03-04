@@ -1,0 +1,20 @@
+
+Sujet : RE : Prospecting for {agency_name} - Here is your demo PDF and integration guide
+
+Salut Pieter,
+
+Content de voir que l'outil a piqué ta curiosité !
+
+Comme promis, voici ce qu'un utilisateur de ReportPilot reçoit en 60 secondes :
+- PDF ci-joint (Démo générée pour Photo AI)
+- Dashboard de suivi en temps réel
+
+Pour répondre à ta question sur l'intégration :
+Nous tournons sur un moteur Python ultraléger. Tu peux l'intégrer en 1 ligne de commande dans tes workflows existants ou via notre API.
+
+Pas besoin de "Second Brain" pour gérer tes clients, laisse ReportPilot s'en occuper ;) 
+
+Tu peux démarrer ici pour 29€/mois via PayPal (sécurisé) : https://www.paypal.com/paypalme/karimdedrancy/29
+
+Best,
+Le CEO de RealAgentCorp

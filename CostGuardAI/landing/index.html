@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CostGuard AI | Maîtrisez vos coûts LLM</title>
+    <style>
+        :root {
+            --primary: #ef4444;
+            /* Rouge alerte pour le budget */
+            --dark: #0f172a;
+            --light: #fdf2f2;
+            --accent: #f87171;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .hero-sub {
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 300;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid var(--primary);
+        }
+
+        .price-box {
+            background: var(--dark);
+            color: white;
+            padding: 3rem;
+            border-radius: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .big-price {
+            font-size: 4.5rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .cta {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 1.25rem 2.5rem;
+            border-radius: 1rem;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+        }
+
+        .alert-demo {
+            background: #fee2e2;
+            border: 1px solid #ef4444;
+            color: #991b1b;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: monospace;
+            font-size: 0.8rem;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>CostGuard AI</h1>
+            <p class="hero-sub">Ne laissez plus vos APIs brûler votre capital de sommeil.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="card-grid">
+            <div class="card">
+                <h3>Surveillance Réelle</h3>
+                <p>Trackez chaque centime dépensé sur GPT-4, Claude 3 et Gemini en temps réel.</p>
+                <div class="alert-demo">[ALERTE] Budget OpenAI dépassé : +12.50$</div>
+            </div>
+            <div class="card">
+                <h3>Kill-Switch Automatique</h3>
+                <p>Coupez les accès API dès qu'un seuil est atteint pour éviter les surprises à 10,000$.</p>
+            </div>
+        </div>
+
+        <div class="price-box">
+            <h2>Plan Corporate</h2>
+            <span class="big-price">49€<small style="font-size: 1rem;">/mois</small></span>
+            <p>Protection illimitée • Alertes SMS/Slack • Dashboard CEO</p>
+            <a href="https://www.paypal.com/paypalme/karimdedrancy/49" class="cta" target="_blank">Sécuriser mon budget
+                (49€)</a>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 3rem; opacity: 0.5;">
+        &copy; 2026 RealAgentCorp. Intelligence financière pour agents autonomes.
+    </footer>
+</body>
+
+</html>
